@@ -41,6 +41,8 @@ public class activity_detail extends AppCompatActivity {
         iconCalendar = findViewById(R.id.iconCalendar);
 
         // === RÉCEPTION DES DONNÉES ===
+        // === RÉCEPTION DES DONNÉES ===
+        // === RÉCEPTION DES DONNÉES ===
         Intent intent = getIntent();
         String name = intent.getStringExtra("name");
         String imagePath = intent.getStringExtra("imagePath");
