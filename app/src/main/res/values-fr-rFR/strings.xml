@@ -1,0 +1,49 @@
+<resources>
+
+    <string name="app_name">Sociétés IT</string>
+    <string name="search_hint">Rechercher une société...</string>
+    <string name="favorites">Favoris</string>
+    <string name="logout">Déconnexion</string>
+    <string name="share_with">Partager avec</string>
+    <string name="discover_company">Découvrez les meilleures entreprises de Sfax</string>
+    <string name="change_language">Changer la langue</string>
+    <string name="choose_language">Choisir la langue</string>
+    <string name="company_name">Nom Société</string>
+    <string name="phone">Téléphone :</string>
+    <string name="email">Email :</string>
+    <string name="website">Site Web :</string>
+    <string name="contact_with">Contact avec</string>
+    <string name="appointment_with">Rendez-vous avec</string>
+    <string name="plan_appointment">Planifier un rendez-vous</string>
+
+    <string name="membership_form">Formulaire dadhésion</string>
+    <string name="first_name">Prénom</string>
+    <string name="second_name">Nom</string>
+
+    <string name="password">Mot de passe</string>
+    <string name="age">Âge</string>
+    <string name="phone_number">Numéro de téléphone</string>
+    <string name="gender">Genre</string>
+    <string name="female">Femme</string>
+    <string name="male">Homme</string>
+    <string name="select_role">Sélectionner votre rôle</string>
+    <string name="client">Client</string>
+    <string name="admin">Administrateur</string>
+    <string name="terms">Jai lu et accepté les termes et conditions</string>
+    <string name="submit">Envoyer</string>
+    <string name="login_title">Connexion</string>
+
+    <string name="login_button">Se connecter</string>
+    <string name="create_account">Créer un compte</string>
+
+
+    <string name="first_fragment_label">Premier fragment</string>
+    <string name="second_fragment_label">Deuxième fragment</string>
+    <string name="next">Suivant</string>
+    <string name="previous">Précédent</string>
+
+    <string name="lorem_ipsum">
+        Texte de démonstration utilisé comme contenu factice.
+    </string>
+
+</resources>

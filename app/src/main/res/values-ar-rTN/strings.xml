@@ -1,0 +1,49 @@
+<resources>
+
+    <string name="app_name">شركات تكنولوجيا المعلومات</string>
+    <string name="search_hint">ابحث عن شركة...</string>
+    <string name="favorites">المفضلة</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="share_with">مشاركة عبر</string>
+    <string name="discover_company">اكتشف أفضل الشركات في صفاقس</string>
+    <string name="change_language">تغيير اللغة</string>
+    <string name="choose_language">اختر اللغة</string>
+    <string name="company_name">اسم الشركة</string>
+    <string name="phone">الهاتف:</string>
+    <string name="email">البريد الإلكتروني:</string>
+    <string name="website">الموقع الإلكتروني:</string>
+    <string name="contact_with">الاتصال بـ</string>
+    <string name="appointment_with">موعد مع</string>
+    <string name="plan_appointment">تحديد موعد</string>
+
+    <string name="membership_form">استمارة التسجيل</string>
+    <string name="first_name">الاسم الأول</string>
+    <string name="second_name">اللقب</string>
+
+    <string name="password">كلمة المرور</string>
+    <string name="age">العمر</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="gender">الجنس</string>
+    <string name="female">أنثى</string>
+    <string name="male">ذكر</string>
+    <string name="select_role">اختر دورك</string>
+    <string name="client">عميل</string>
+    <string name="admin">مدير</string>
+    <string name="terms">لقد قرأت وقبلت الشروط والأحكام</string>
+    <string name="submit">تسجيل</string>
+    <string name="login_title">تسجيل الدخول</string>
+
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="create_account">إنشاء حساب</string>
+
+
+    <string name="first_fragment_label">المقطع الأول</string>
+    <string name="second_fragment_label">المقطع الثاني</string>
+    <string name="next">التالي</string>
+    <string name="previous">السابق</string>
+
+    <string name="lorem_ipsum">
+        هذا نص تجريبي يُستخدم لأغراض العرض.
+    </string>
+
+</resources>

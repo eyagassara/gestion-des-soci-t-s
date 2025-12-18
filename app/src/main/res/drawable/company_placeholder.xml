@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- simple icône caméra -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M12,5c-3.87,0 -7,3.13 -7,7s3.13,7 7,7 7,-3.13 7,-7 -3.13,-7 -7,-7zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM21,7h-3.17l-1.84,-2.46C15.69,4.21 15.37,4 15,4h-6c-0.37,0 -0.69,0.21 -0.99,0.54L6.17,7H3v12h18V7z"/>
+</vector>
